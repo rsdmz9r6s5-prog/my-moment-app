@@ -1,0 +1,1 @@
+module.exports={testDir:'.',testMatch:'browser.spec.cjs',use:{browserName:'webkit',baseURL:'http://127.0.0.1:4173'},webServer:{command:'python3 -m http.server 4173',port:4173,reuseExistingServer:false}};
